@@ -2,17 +2,17 @@
 
 public class IntPoint {
     // Instance Variables (fields)
-    int x = 0;
-    int y = 0;
+    public int x = 0;
+    public int y = 0;
 
-    // Origin Constructor
-    public IntPoint() {
-    }
-
-    // Specific Constructor
+    // Full Constructor
     public IntPoint(int x, int y) {
         this.x = x;
         this.y = y;
+    }
+
+    // Origin Constructor
+    public IntPoint() {
     }
 
     // Static Methods
